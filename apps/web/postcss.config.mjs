@@ -1,0 +1,1 @@
+export { default } from "@treeshake-bug/ui/postcss.config";
